@@ -1,12 +1,12 @@
 {
-    "version": "0.5.3",
+    "version": "0.5.4",
     "description": "Classic-style music player",
     "homepage": "https://hossam.kr/apps/hossam-soriamp/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/leekh4232/hossam-soriamp/releases/download/v0.5.3/Hossam-SoriAmp-Windows-0.5.3.zip",
-            "hash": "4eb1e90c1c7314c35dfa31af9cbdbbc6b218fd39ba18d8d753e1fec20e11ef0c"
+            "url": "https://github.com/leekh4232/hossam-soriamp/releases/download/v0.5.4/Hossam-SoriAmp-Windows-0.5.4.zip",
+            "hash": "37c48c8d6ca865b16160342695f9f83d2abcb6a138401b8dcfe21ee88ed9870b"
         }
     },
     "extract_dir": "SoriAmp",
