@@ -1,13 +1,13 @@
 {
-    "version": "0.0.9",
+    "version": "0.0.10",
     "description": "AI-assisted sticky note board and mind map",
     "homepage": "https://hossam.kr/apps/hossam-idea-board/",
     "license": "AGPL-3.0-only",
     "depends": "main/7zip",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/leekh4232/hossam-idea-board/releases/download/v0.0.9/hossam-idea-board-windows-x64-setup.exe#/dl.7z",
-            "hash": "c083df92551a0f407c6c357f24b3ae928ac6c663580b79e5103f535a93a35e28"
+            "url": "https://github.com/leekh4232/hossam-idea-board/releases/download/v0.0.10/hossam-idea-board-windows-x64-setup.exe#/dl.7z",
+            "hash": "c2c59018d41e37cc288a1956d878ecf4c4365d2a959ddfb717ce49495ade84a3"
         }
     },
     "##": "설치 프로그램을 돌리지 않고 풀기만 함. 앱의 자동 업데이트(설치 프로그램)는 UninstallString의 폴더에 설치하므로 그 값을 Scoop의 current로 둠. 표시 이름이 없어 Windows의 앱 목록에는 나오지 않음",
