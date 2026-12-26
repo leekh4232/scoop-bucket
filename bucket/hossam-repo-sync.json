@@ -1,16 +1,16 @@
 {
-    "version": "0.25.4",
+    "version": "0.25.5",
     "description": "Git repository manager and synchroniser",
     "homepage": "https://hossam.kr/apps/hossam-repo-sync/",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/leekh4232/hossam-repo-sync/releases/download/v0.25.4/hossam-repo-sync-windows-x64.exe#/Hossam Repo Sync.exe",
-            "hash": "6168b560f5e519e3fa3d270088e247983dc9121af35507ccea4772a39631f31c"
+            "url": "https://github.com/leekh4232/hossam-repo-sync/releases/download/v0.25.5/hossam-repo-sync-windows-x64.exe#/Hossam Repo Sync.exe",
+            "hash": "fc335a706a507c658068d730be3e8a64f7c8f1c86a1428fd1cc56465f0e163e6"
         },
         "arm64": {
-            "url": "https://github.com/leekh4232/hossam-repo-sync/releases/download/v0.25.4/hossam-repo-sync-windows-arm64.exe#/Hossam Repo Sync.exe",
-            "hash": "06a37753a779b9ba470c1b2041912132b6ba4bf91c0dae051af6505bf38b9f26"
+            "url": "https://github.com/leekh4232/hossam-repo-sync/releases/download/v0.25.5/hossam-repo-sync-windows-arm64.exe#/Hossam Repo Sync.exe",
+            "hash": "20495692a39d40dbffd95f5815e8fcded824aad528ddc2fbdd16ed815298125f"
         }
     },
     "bin": [
