@@ -1,12 +1,12 @@
 {
-    "version": "0.12.3",
+    "version": "0.12.5",
     "description": "Runs and manages local development sites",
     "homepage": "https://hossam.kr/apps/hossam-site-manager/",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/leekh4232/hossam-site-manager/releases/download/v0.12.3/hossam-site-manager-windows-x64.zip",
-            "hash": "54315f436a0793f91844713ae8ad6cf182a951577a57201a56205dc74de3bad5"
+            "url": "https://github.com/leekh4232/hossam-site-manager/releases/download/v0.12.5/hossam-site-manager-windows-x64.zip",
+            "hash": "289d96053ab620f9e6739fbde9a34c2f3c98f14ecd193283d8ae5bab8c9f805d"
         }
     },
     "##": "앱의 자동 업데이트가 프로그램 폴더를 통째로 바꿈. extract_dir로 폴더를 벗기면 Scoop의 current 연결이 바뀌어 깨짐",
