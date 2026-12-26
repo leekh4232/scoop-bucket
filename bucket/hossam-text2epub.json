@@ -1,12 +1,12 @@
 {
-    "version": "0.2.7",
+    "version": "0.2.8",
     "description": "Converts Markdown and text manuscripts to EPUB",
     "homepage": "https://hossam.kr/apps/hossam-text2epub/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/leekh4232/hossam-text2epub/releases/download/v0.2.7/Hossam-Text2Epub-windows-x64.exe#/Hossam Text2Epub.exe",
-            "hash": "e9829cc46daec19b0c5ef780a12f40eacecfafb9947c2287d02ee326a907e630"
+            "url": "https://github.com/leekh4232/hossam-text2epub/releases/download/v0.2.8/Hossam-Text2Epub-windows-x64.exe#/Hossam Text2Epub.exe",
+            "hash": "118c1bd9cc349be9e11fa8478889b8965e87b6363c056b7406b897461088d7bf"
         }
     },
     "bin": [
