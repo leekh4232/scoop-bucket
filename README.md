@@ -42,7 +42,10 @@ scoop install hossam/hossam-repo-sync
 
 ## 업데이트
 
-앱을 완전히 끝낸 뒤 실행함. 트레이에 남아 있거나 AI 프로그램이 켜 둔 앱이 있으면 Scoop이 업데이트하지 않고 알림
+앱을 완전히 끝낸 뒤 실행함. 트레이에 남아 있거나 AI 프로그램이 켜 둔 앱이 있으면 Scoop이 업데이트하거나 지우지 않고 알림
+
+- Repo Sync, SoriAmp: 창을 닫아도 트레이에 남음. 트레이 아이콘을 오른쪽 클릭해 「종료」 선택
+- Site Manager: 같은 방법으로 「모두 끄고 종료」 선택
 
 ```powershell
 scoop update
