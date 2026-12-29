@@ -1,12 +1,12 @@
 {
-    "version": "0.1.4",
+    "version": "0.1.5",
     "description": "Command line tool for blocked port diagnosis and firewall management",
     "homepage": "https://hossam.kr/apps/hossam-firewall/",
     "license": "AGPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/leekh4232/hossam-firewall/releases/download/v0.1.4/hossam-firewall-cli-windows-x64.zip",
-            "hash": "2429d57744f74318ca210cc71b83bc2f66aeb7a4b701628e5f27c79f916daea8"
+            "url": "https://github.com/leekh4232/hossam-firewall/releases/download/v0.1.5/hossam-firewall-cli-windows-x64.zip",
+            "hash": "8df9512393d7d5fe7b07a4f6ce4adb1105b0e77869c7bdd13158f90b1eced9eb"
         }
     },
     "bin": "hossam-firewall.exe",

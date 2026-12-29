@@ -1,12 +1,12 @@
 {
-    "version": "0.1.4",
+    "version": "0.1.5",
     "description": "Blocked port diagnosis and firewall manager",
     "homepage": "https://hossam.kr/apps/hossam-firewall/",
     "license": "AGPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/leekh4232/hossam-firewall/releases/download/v0.1.4/hossam-firewall-windows-x64.zip",
-            "hash": "2584bddd0099704111644541b0757cb09afeebe4da77fc481b12a45a6673c0e8"
+            "url": "https://github.com/leekh4232/hossam-firewall/releases/download/v0.1.5/hossam-firewall-windows-x64.zip",
+            "hash": "c8c77c54df3a7957de526e5c807c4b285d84febc854f677483d9617931266382"
         }
     },
     "shortcuts": [
