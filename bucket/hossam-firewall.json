@@ -1,31 +1,32 @@
 {
-    "version": "0.1.5",
+    "version": "0.2.0",
     "description": "Blocked port diagnosis and firewall manager",
-    "homepage": "https://hossam.kr/apps/hossam-firewall/",
+    "homepage": "https://hossam.kr/apps/mallang-firewall/",
     "license": "AGPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/leekh4232/hossam-firewall/releases/download/v0.1.5/hossam-firewall-windows-x64.zip",
-            "hash": "c8c77c54df3a7957de526e5c807c4b285d84febc854f677483d9617931266382"
+            "url": "https://github.com/leekh4232/mallang-firewall/releases/download/v0.2.0/mallang-firewall-windows-x64.zip",
+            "hash": "2f642677c3c2949f9d8cd62de69e52313acd8b8f680a66c01b6799bbedfa6718"
         }
     },
     "shortcuts": [
         [
-            "hossam-firewall-gui.exe",
-            "Hossam Firewall"
+            "mallang-firewall-gui.exe",
+            "말랑말랑 방화벽"
         ]
     ],
+    "post_install": "Remove-Item \"$(shortcut_folder $global)\\Hossam Firewall.lnk\" -Force -ErrorAction SilentlyContinue",
     "notes": [
         "앱을 지워도 이 앱이 바꾼 방화벽 규칙은 남습니다.",
         "지우기 전에 앱의 「변경 기록」에서 되돌리세요."
     ],
     "checkver": {
-        "github": "https://github.com/leekh4232/hossam-firewall"
+        "github": "https://github.com/leekh4232/mallang-firewall"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/leekh4232/hossam-firewall/releases/download/v$version/hossam-firewall-windows-x64.zip"
+                "url": "https://github.com/leekh4232/mallang-firewall/releases/download/v$version/mallang-firewall-windows-x64.zip"
             }
         }
     }

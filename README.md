@@ -31,12 +31,12 @@ scoop install hossam/hossam-repo-sync
 | [Hossam Repo Sync](https://hossam.kr/apps/hossam-repo-sync/) | Git 저장소 여러 개를 한 창에서 동기화 | `hossam-repo-sync` | `hossam-repo-sync` |
 | [Hossam Site Manager](https://hossam.kr/apps/hossam-site-manager/) | 로컬 개발 사이트 실행과 관리 | `hossam-site-manager` | `hsm` |
 | [Hossam SoriAmp](https://hossam.kr/apps/hossam-soriamp/) | 클래식 스타일 음악 플레이어 | `hossam-soriamp` | |
-| [Hossam Firewall](https://hossam.kr/apps/hossam-firewall/) | 막힌 포트의 원인 찾기와 방화벽 관리 | `hossam-firewall` | |
-| [Hossam Firewall 명령](https://github.com/leekh4232/hossam-firewall#명령) | AI와 스크립트용 방화벽 명령 | `hossam-firewall-cli` | `hossam-firewall` |
+| [말랑말랑 방화벽](https://hossam.kr/apps/mallang-firewall/) | 막힌 포트의 원인 찾기와 방화벽 관리 | `mallang-firewall` | |
+| [말랑말랑 방화벽 명령](https://github.com/leekh4232/mallang-firewall#명령) | AI와 스크립트용 방화벽 명령 | `mallang-firewall-cli` | `mallang-firewall`, `hossam-firewall` |
 | [말랑말랑 Text2Epub](https://hossam.kr/apps/mallang-text2epub/) | Markdown·TXT 원고를 EPUB 전자책으로 변환 | `mallang-text2epub` | `mallang-text2epub`, `txt2epub` |
 
 - 필요한 윈도우: Windows 10 이상 64비트. ARM용 Windows에서는 Repo Sync만 ARM64 파일로, 나머지는 x64 파일로 설치
-- Firewall: 화면을 그리는 [WebView2 런타임](https://developer.microsoft.com/microsoft-edge/webview2/) 필요. Windows 11에는 들어 있음
+- 말랑말랑 방화벽: 화면을 그리는 [WebView2 런타임](https://developer.microsoft.com/microsoft-edge/webview2/) 필요. Windows 11에는 들어 있음
 
 ## 업데이트
 
@@ -50,7 +50,7 @@ scoop update
 scoop update hossam-repo-sync
 ```
 
-Firewall을 뺀 앱은 앱 안의 자동 업데이트로 받아도 됨. 이때 `scoop list`에는 이전 버전이 보이며, 다음 `scoop update`에서 맞춰짐
+말랑말랑 방화벽을 뺀 앱은 앱 안의 자동 업데이트로 받아도 됨. 이때 `scoop list`에는 이전 버전이 보이며, 다음 `scoop update`에서 맞춰짐
 
 ## 삭제
 
@@ -62,7 +62,7 @@ scoop uninstall hossam-repo-sync
 
 ## 직접 내려받아 쓰던 앱
 
-- Repo Sync, Site Manager, SoriAmp, Firewall, Text2Epub: 앱을 끝내고 Scoop으로 설치한 뒤 이전 파일이나 폴더 삭제. 설정은 프로그램 폴더 밖에 있어 그대로 이어짐. 자동으로 켜기와 AI(MCP) 등록은 이전 자리를 가리키므로 새 앱에서 다시 등록
+- Repo Sync, Site Manager, SoriAmp, 말랑말랑 방화벽, Text2Epub: 앱을 끝내고 Scoop으로 설치한 뒤 이전 파일이나 폴더 삭제. 설정은 프로그램 폴더 밖에 있어 그대로 이어짐. 자동으로 켜기와 AI(MCP) 등록은 이전 자리를 가리키므로 새 앱에서 다시 등록
 
 ## 넣지 않은 앱
 

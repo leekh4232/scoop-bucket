@@ -1,0 +1,33 @@
+{
+    "version": "0.2.0",
+    "description": "Command line tool for blocked port diagnosis and firewall management",
+    "homepage": "https://hossam.kr/apps/mallang-firewall/",
+    "license": "AGPL-3.0-or-later",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/leekh4232/mallang-firewall/releases/download/v0.2.0/mallang-firewall-cli-windows-x64.zip",
+            "hash": "d07c1704da43f44cfe4e24ebe88df21f3b3ff5e106d5e92ec990fe18e9bf2a5e"
+        }
+    },
+    "bin": [
+        "mallang-firewall.exe",
+        [
+            "mallang-firewall.exe",
+            "hossam-firewall"
+        ]
+    ],
+    "notes": [
+        "이 명령을 지워도 바꾼 방화벽 규칙은 남습니다.",
+        "지우기 전에 mallang-firewall history로 번호를 찾아 mallang-firewall undo 번호로 되돌리세요."
+    ],
+    "checkver": {
+        "github": "https://github.com/leekh4232/mallang-firewall"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/leekh4232/mallang-firewall/releases/download/v$version/mallang-firewall-cli-windows-x64.zip"
+            }
+        }
+    }
+}
