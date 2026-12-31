@@ -1,0 +1,42 @@
+{
+    "version": "0.26.4",
+    "description": "Git repository manager and synchroniser",
+    "homepage": "https://hossam.kr/apps/mallang-repo-sync/",
+    "license": "AGPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/leekh4232/mallang-repo-sync/releases/download/v0.26.4/mallang-repo-sync-windows-x64.exe#/mallang-repo-sync.exe",
+            "hash": "e674b7f286d637ed8a952e6b947fd5a051b256d69519820b1b2690fea7749efb"
+        },
+        "arm64": {
+            "url": "https://github.com/leekh4232/mallang-repo-sync/releases/download/v0.26.4/mallang-repo-sync-windows-arm64.exe#/mallang-repo-sync.exe",
+            "hash": "8523f94ef0554d70e8b497406bae4c2d5be9739e1f15c9d7a9b8a174d6f14bd9"
+        }
+    },
+    "bin": [
+        "mallang-repo-sync.exe",
+        [
+            "mallang-repo-sync.exe",
+            "hossam-repo-sync"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "mallang-repo-sync.exe",
+            "말랑말랑 Repo Sync"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/leekh4232/mallang-repo-sync"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/leekh4232/mallang-repo-sync/releases/download/v$version/mallang-repo-sync-windows-x64.exe#/mallang-repo-sync.exe"
+            },
+            "arm64": {
+                "url": "https://github.com/leekh4232/mallang-repo-sync/releases/download/v$version/mallang-repo-sync-windows-arm64.exe#/mallang-repo-sync.exe"
+            }
+        }
+    }
+}

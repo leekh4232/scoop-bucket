@@ -21,14 +21,14 @@ scoop bucket add hossam https://github.com/leekh4232/scoop-bucket
 ## 설치
 
 ```powershell
-scoop install hossam/hossam-repo-sync
+scoop install hossam/mallang-repo-sync
 ```
 
 마지막 이름만 아래 표의 이름으로 바꾸면 됨. 앱은 시작 메뉴의 「Scoop Apps」에서 엶
 
 | 앱 | 하는 일 | 설치 이름 | 명령 |
 | --- | --- | --- | --- |
-| [Hossam Repo Sync](https://hossam.kr/apps/hossam-repo-sync/) | Git 저장소 여러 개를 한 창에서 동기화 | `hossam-repo-sync` | `hossam-repo-sync` |
+| [말랑말랑 Repo Sync](https://hossam.kr/apps/mallang-repo-sync/) | Git 저장소 여러 개를 한 창에서 동기화 | `mallang-repo-sync` | `mallang-repo-sync`, `hossam-repo-sync` |
 | [말랑말랑 Site Manager](https://hossam.kr/apps/mallang-site-manager/) | 로컬 개발 사이트 실행과 관리 | `mallang-site-manager` | `mallang-site-manager` |
 | [말랑말랑 SoriAmp](https://hossam.kr/apps/mallang-soriamp/) | 클래식 스타일 음악 플레이어 | `mallang-soriamp` | |
 | [말랑말랑 방화벽](https://hossam.kr/apps/mallang-firewall/) | 막힌 포트의 원인 찾기와 방화벽 관리 | `mallang-firewall` | |
@@ -47,7 +47,7 @@ scoop install hossam/hossam-repo-sync
 
 ```powershell
 scoop update
-scoop update hossam-repo-sync
+scoop update mallang-repo-sync
 ```
 
 말랑말랑 방화벽을 뺀 앱은 앱 안의 자동 업데이트로 받아도 됨. 이때 `scoop list`에는 이전 버전이 보이며, 다음 `scoop update`에서 맞춰짐
@@ -57,7 +57,7 @@ scoop update hossam-repo-sync
 앱 안에서 로그인할 때 자동으로 켜기와 AI(MCP) 등록을 먼저 끄고, 앱을 끝낸 뒤 실행함. 설정은 지우지 않음
 
 ```powershell
-scoop uninstall hossam-repo-sync
+scoop uninstall mallang-repo-sync
 ```
 
 ## 직접 내려받아 쓰던 앱
