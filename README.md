@@ -66,7 +66,7 @@ scoop uninstall hossam-repo-sync
 
 ## 넣지 않은 앱
 
-[Hossam App Manager](https://hossam.kr/apps/hossam-app-manager/)는 휴대용 앱을 모아 둔 폴더에 exe를 넣고 쓰는 앱임. Scoop은 버전마다 프로그램 폴더를 새로 만들고 이전 폴더를 정리하므로, 그 폴더에 넣은 앱이 함께 지워질 수 있어 직접 내려받아 씀
+[말랑말랑 앱 관리자](https://hossam.kr/apps/mallang-app-manager/)는 휴대용 앱을 모아 둔 폴더에 exe를 넣고 쓰는 앱임. Scoop은 버전마다 프로그램 폴더를 새로 만들고 이전 폴더를 정리하므로, 그 폴더에 넣은 앱이 함께 지워질 수 있어 직접 내려받아 씀
 
 ## 새 버전 반영
 
