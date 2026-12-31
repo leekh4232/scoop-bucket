@@ -1,0 +1,35 @@
+{
+    "version": "0.2.9",
+    "description": "Converts Markdown and text manuscripts to EPUB",
+    "homepage": "https://hossam.kr/apps/mallang-text2epub/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/leekh4232/mallang-text2epub/releases/download/v0.2.9/mallang-text2epub-windows-x64.exe#/mallang-text2epub.exe",
+            "hash": "c41c69706edbac6a0eecd6791efd75adede0dd91f807ff6af8045933afe28352"
+        }
+    },
+    "bin": [
+        "mallang-text2epub.exe",
+        [
+            "mallang-text2epub.exe",
+            "txt2epub"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "mallang-text2epub.exe",
+            "말랑말랑 Text2Epub"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/leekh4232/mallang-text2epub"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/leekh4232/mallang-text2epub/releases/download/v$version/mallang-text2epub-windows-x64.exe#/mallang-text2epub.exe"
+            }
+        }
+    }
+}

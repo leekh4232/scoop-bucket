@@ -1,33 +1,34 @@
 {
-    "version": "0.2.8",
+    "version": "0.2.9",
     "description": "Converts Markdown and text manuscripts to EPUB",
-    "homepage": "https://hossam.kr/apps/hossam-text2epub/",
+    "homepage": "https://hossam.kr/apps/mallang-text2epub/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/leekh4232/hossam-text2epub/releases/download/v0.2.8/Hossam-Text2Epub-windows-x64.exe#/Hossam Text2Epub.exe",
-            "hash": "118c1bd9cc349be9e11fa8478889b8965e87b6363c056b7406b897461088d7bf"
+            "url": "https://github.com/leekh4232/mallang-text2epub/releases/download/v0.2.9/mallang-text2epub-windows-x64.exe#/mallang-text2epub.exe",
+            "hash": "c41c69706edbac6a0eecd6791efd75adede0dd91f807ff6af8045933afe28352"
         }
     },
     "bin": [
+        "mallang-text2epub.exe",
         [
-            "Hossam Text2Epub.exe",
+            "mallang-text2epub.exe",
             "txt2epub"
         ]
     ],
     "shortcuts": [
         [
-            "Hossam Text2Epub.exe",
-            "Hossam Text2Epub"
+            "mallang-text2epub.exe",
+            "말랑말랑 Text2Epub"
         ]
     ],
     "checkver": {
-        "github": "https://github.com/leekh4232/hossam-text2epub"
+        "github": "https://github.com/leekh4232/mallang-text2epub"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/leekh4232/hossam-text2epub/releases/download/v$version/Hossam-Text2Epub-windows-x64.exe#/Hossam Text2Epub.exe"
+                "url": "https://github.com/leekh4232/mallang-text2epub/releases/download/v$version/mallang-text2epub-windows-x64.exe#/mallang-text2epub.exe"
             }
         }
     }
