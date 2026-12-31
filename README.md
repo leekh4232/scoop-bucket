@@ -29,7 +29,7 @@ scoop install hossam/hossam-repo-sync
 | 앱 | 하는 일 | 설치 이름 | 명령 |
 | --- | --- | --- | --- |
 | [Hossam Repo Sync](https://hossam.kr/apps/hossam-repo-sync/) | Git 저장소 여러 개를 한 창에서 동기화 | `hossam-repo-sync` | `hossam-repo-sync` |
-| [Hossam Site Manager](https://hossam.kr/apps/hossam-site-manager/) | 로컬 개발 사이트 실행과 관리 | `hossam-site-manager` | `hsm` |
+| [말랑말랑 Site Manager](https://hossam.kr/apps/mallang-site-manager/) | 로컬 개발 사이트 실행과 관리 | `mallang-site-manager` | `mallang-site-manager` |
 | [말랑말랑 SoriAmp](https://hossam.kr/apps/mallang-soriamp/) | 클래식 스타일 음악 플레이어 | `mallang-soriamp` | |
 | [말랑말랑 방화벽](https://hossam.kr/apps/mallang-firewall/) | 막힌 포트의 원인 찾기와 방화벽 관리 | `mallang-firewall` | |
 | [말랑말랑 방화벽 명령](https://github.com/leekh4232/mallang-firewall#명령) | AI와 스크립트용 방화벽 명령 | `mallang-firewall-cli` | `mallang-firewall`, `hossam-firewall` |
@@ -87,5 +87,5 @@ GitHub Actions가 하루 한 번(한국 시각 05:47 무렵) 앱마다 최신 �
 앱마다 먼저 확인할 것이 있음
 
 - 데이터 자리: 실행 파일 옆에 두는 앱은 `persist` 필요. 사용자가 프로그램 폴더에 파일을 넣는 앱은 제외
-- 자체 업데이트: 파일만 바꾸면 그대로 사용. 프로그램 폴더를 통째로 바꾸면 `hossam-site-manager`처럼 폴더를 한 단계 아래에 두기
+- 자체 업데이트: 파일만 바꾸면 그대로 사용. 프로그램 폴더를 통째로 바꾸면 `mallang-site-manager`처럼 폴더를 한 단계 아래에 두기
 - ARM용 Windows: x64 파일만 있는 앱을 `#/dl.7z`로 풀 때는 `depends`에 `main/7zip` 명시
