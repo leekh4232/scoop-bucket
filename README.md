@@ -34,11 +34,9 @@ scoop install hossam/hossam-repo-sync
 | [Hossam Firewall](https://hossam.kr/apps/hossam-firewall/) | 막힌 포트의 원인 찾기와 방화벽 관리 | `hossam-firewall` | |
 | [Hossam Firewall 명령](https://github.com/leekh4232/hossam-firewall#명령) | AI와 스크립트용 방화벽 명령 | `hossam-firewall-cli` | `hossam-firewall` |
 | [Hossam Text2Epub](https://hossam.kr/apps/hossam-text2epub/) | Markdown·TXT 원고를 EPUB 전자책으로 변환 | `hossam-text2epub` | `txt2epub` |
-| [Hossam Idea Board](https://hossam.kr/apps/hossam-idea-board/) | AI와 함께 생각을 정리하는 포스트잇 보드와 마인드맵 | `hossam-idea-board` | |
 
 - 필요한 윈도우: Windows 10 이상 64비트. ARM용 Windows에서는 Repo Sync만 ARM64 파일로, 나머지는 x64 파일로 설치
-- Firewall과 Idea Board: 화면을 그리는 [WebView2 런타임](https://developer.microsoft.com/microsoft-edge/webview2/) 필요. Windows 11에는 들어 있음
-- Idea Board: 설치 파일을 푸는 7-Zip도 Scoop이 함께 설치
+- Firewall: 화면을 그리는 [WebView2 런타임](https://developer.microsoft.com/microsoft-edge/webview2/) 필요. Windows 11에는 들어 있음
 
 ## 업데이트
 
@@ -65,7 +63,6 @@ scoop uninstall hossam-repo-sync
 ## 직접 내려받아 쓰던 앱
 
 - Repo Sync, Site Manager, SoriAmp, Firewall, Text2Epub: 앱을 끝내고 Scoop으로 설치한 뒤 이전 파일이나 폴더 삭제. 설정은 프로그램 폴더 밖에 있어 그대로 이어짐. 자동으로 켜기와 AI(MCP) 등록은 이전 자리를 가리키므로 새 앱에서 다시 등록
-- Idea Board: Windows 설정의 앱 목록에서 먼저 제거한 뒤 설치. 제거할 때 앱 데이터를 함께 지우는 항목은 고르지 않음. 제거하지 않으면 Scoop 설치가 멈춤
 
 ## 넣지 않은 앱
 
@@ -82,7 +79,7 @@ GitHub Actions가 하루 한 번(한국 시각 05:47 무렵) 앱마다 최신 �
 
 첫 릴리스를 공개한 뒤 진행함
 
-1. 비슷한 앱의 `bucket/*.json`을 `bucket/<앱 저장소 이름>.json`으로 복사. exe 하나는 `hossam-text2epub`, zip은 `hossam-soriamp`, 설치 프로그램(Tauri NSIS)은 `hossam-idea-board`
+1. 비슷한 앱의 `bucket/*.json`을 `bucket/<앱 저장소 이름>.json`으로 복사. exe 하나는 `hossam-text2epub`, zip은 `hossam-soriamp`
 2. `version`을 `0`으로 두고 설명, 주소, `shortcuts`, `bin`, `checkver`, `autoupdate` 수정
 3. `python3 .github/scripts/update_manifests.py`로 최신 버전, 주소, 해시 채우기. 로그인한 `gh` 필요
 4. 위의 표에 앱 추가
