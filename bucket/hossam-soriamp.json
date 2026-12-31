@@ -1,28 +1,28 @@
 {
-    "version": "0.5.6",
+    "version": "0.6.0",
     "description": "Classic-style music player",
-    "homepage": "https://hossam.kr/apps/hossam-soriamp/",
+    "homepage": "https://hossam.kr/apps/mallang-soriamp/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/leekh4232/hossam-soriamp/releases/download/v0.5.6/Hossam-SoriAmp-Windows-0.5.6.zip",
-            "hash": "6f78113e30d762e0a7e6d59fccb77dfe8bbf3b56659d80d4f6ced41222a63a85"
+            "url": "https://github.com/leekh4232/mallang-soriamp/releases/download/v0.6.0/mallang-soriamp-Windows-0.6.0.zip",
+            "hash": "498cfbc5e749f2dd3bb8731f87ecb0d7b900dd735ba724684bd89566dfe4df97"
         }
     },
-    "extract_dir": "SoriAmp",
+    "extract_dir": "말랑말랑 SoriAmp",
     "shortcuts": [
         [
-            "Hossam SoriAmp.exe",
-            "Hossam SoriAmp"
+            "mallang-soriamp.exe",
+            "말랑말랑 SoriAmp"
         ]
     ],
     "checkver": {
-        "github": "https://github.com/leekh4232/hossam-soriamp"
+        "github": "https://github.com/leekh4232/mallang-soriamp"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/leekh4232/hossam-soriamp/releases/download/v$version/Hossam-SoriAmp-Windows-$version.zip"
+                "url": "https://github.com/leekh4232/mallang-soriamp/releases/download/v$version/mallang-soriamp-Windows-$version.zip"
             }
         }
     }

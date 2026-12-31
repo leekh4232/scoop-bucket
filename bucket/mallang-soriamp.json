@@ -1,0 +1,29 @@
+{
+    "version": "0.6.0",
+    "description": "Classic-style music player",
+    "homepage": "https://hossam.kr/apps/mallang-soriamp/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/leekh4232/mallang-soriamp/releases/download/v0.6.0/mallang-soriamp-Windows-0.6.0.zip",
+            "hash": "498cfbc5e749f2dd3bb8731f87ecb0d7b900dd735ba724684bd89566dfe4df97"
+        }
+    },
+    "extract_dir": "말랑말랑 SoriAmp",
+    "shortcuts": [
+        [
+            "mallang-soriamp.exe",
+            "말랑말랑 SoriAmp"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/leekh4232/mallang-soriamp"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/leekh4232/mallang-soriamp/releases/download/v$version/mallang-soriamp-Windows-$version.zip"
+            }
+        }
+    }
+}

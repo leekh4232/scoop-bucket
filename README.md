@@ -30,7 +30,7 @@ scoop install hossam/hossam-repo-sync
 | --- | --- | --- | --- |
 | [Hossam Repo Sync](https://hossam.kr/apps/hossam-repo-sync/) | Git 저장소 여러 개를 한 창에서 동기화 | `hossam-repo-sync` | `hossam-repo-sync` |
 | [Hossam Site Manager](https://hossam.kr/apps/hossam-site-manager/) | 로컬 개발 사이트 실행과 관리 | `hossam-site-manager` | `hsm` |
-| [Hossam SoriAmp](https://hossam.kr/apps/hossam-soriamp/) | 클래식 스타일 음악 플레이어 | `hossam-soriamp` | |
+| [말랑말랑 SoriAmp](https://hossam.kr/apps/mallang-soriamp/) | 클래식 스타일 음악 플레이어 | `mallang-soriamp` | |
 | [말랑말랑 방화벽](https://hossam.kr/apps/mallang-firewall/) | 막힌 포트의 원인 찾기와 방화벽 관리 | `mallang-firewall` | |
 | [말랑말랑 방화벽 명령](https://github.com/leekh4232/mallang-firewall#명령) | AI와 스크립트용 방화벽 명령 | `mallang-firewall-cli` | `mallang-firewall`, `hossam-firewall` |
 | [말랑말랑 Text2Epub](https://hossam.kr/apps/mallang-text2epub/) | Markdown·TXT 원고를 EPUB 전자책으로 변환 | `mallang-text2epub` | `mallang-text2epub`, `txt2epub` |
@@ -79,7 +79,7 @@ GitHub Actions가 하루 한 번(한국 시각 05:47 무렵) 앱마다 최신 �
 
 첫 릴리스를 공개한 뒤 진행함
 
-1. 비슷한 앱의 `bucket/*.json`을 `bucket/<앱 저장소 이름>.json`으로 복사. exe 하나는 `mallang-text2epub`, zip은 `hossam-soriamp`
+1. 비슷한 앱의 `bucket/*.json`을 `bucket/<앱 저장소 이름>.json`으로 복사. exe 하나는 `mallang-text2epub`, zip은 `mallang-soriamp`
 2. `version`을 `0`으로 두고 설명, 주소, `shortcuts`, `bin`, `checkver`, `autoupdate` 수정
 3. `python3 .github/scripts/update_manifests.py`로 최신 버전, 주소, 해시 채우기. 로그인한 `gh` 필요
 4. 위의 표에 앱 추가
